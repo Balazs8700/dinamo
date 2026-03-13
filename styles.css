@@ -60,3 +60,7 @@ a {
   color: white;
   padding: 10px;
 }
+
+a:hover {
+  color: red;
+}
